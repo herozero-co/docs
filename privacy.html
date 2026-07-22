@@ -1,54 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>    <meta charset="UTF-8">
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Error404 Network</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; background: #f9f9f9; }
-        .container { background: white; padding: 40px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-        h1 { color: #00bcd4; }
-        h2 { color: #333; border-bottom: 1px solid #eee; padding-bottom: 10px; }
-        p, li { color: #555; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background-color: #0a0a0a;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            background: #121212;
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid #00bcd4;
+            box-shadow: 0 0 20px rgba(0, 188, 212, 0.15);
+        }
+        h1 {
+            color: #00bcd4;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .last-update {
+            text-align: center;
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #00bcd4;
+            margin-top: 30px;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+        }
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background-color: #00bcd4;
+            margin-right: 15px;
+            border-radius: 50%;
+        }
+        p, li {
+            color: #b0b0b0;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 25px;
+        }
+        ul li::before {
+            content: "•";
+            color: #00bcd4;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        .contact-box {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(0, 188, 212, 0.05);
+            border-radius: 8px;
+            text-align: center;
+            border: 1px dashed #00bcd4;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 0.85em;
+        }
+        strong {
+            color: #ffffff;
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy & Security Policy</h1>
-        <p><strong>Last Updated: October 26, 2023</strong></p>
-        
-        <h2>1. Data Collection</h2>
-        <p>We collect basic information like email and name via Google Sign-In for account security...</p>
-        
-     
-1. Introduction & Mission
-At Error404 Network, your privacy is our top priority. This policy outlines how we handle your data to provide a safe, fair, and transparent cloud mining experience. By using the app, you agree to the terms described herein.
-2. Data Collection & Authentication
-We collect minimal personal information necessary for account security. When you register via Google Sign-In, we collect your Name, Email, and Profile Picture. This information is used exclusively to verify your identity and protect your mined balance.
-3. Mining Data & "Proof of Presence"
-To ensure a fair distribution of $E404 tokens, we record your local mining sessions, start/end timestamps, and "Proof of Presence" logs. This data is processed on our secure servers to calculate rewards without taxing your device's hardware.
-4. Data Security & Encryption
-All user data and financial balances are stored on encrypted cloud servers managed by Supabase. We utilize strict Row Level Security (RLS) protocols, ensuring that your private data is accessible only to you and cannot be intercepted by other users.
-5. Advertisement & Operational Funding
-Error404 Network follows an ad-supported model. Revenue generated from Google AdMob is used to fund our high-scale infrastructure, including server maintenance, real-time database costs, and security audits. Displaying ads allows us to keep the service 100% free for the community.
-6. Anti-Cheat & Network Integrity
-To protect the value of $E404 tokens, we monitor device identifiers to prevent "Sybil attacks" (creating multiple accounts). Any attempt to manipulate system time, use emulators, or use cheating tools will result in a permanent account ban and forfeiture of balance.
-7. Third-Party Service Providers
-We integrate with trusted industry leaders to provide our services:
-•
-Supabase: For secure authentication and database management.
-•
-Firebase: For real-time project news and cloud notifications.
-•
-Google AdMob: For providing integrated advertisements.
-8. Children’s Privacy
-Our services are not directed at individuals under the age of 13. We do not knowingly collect personal data from children. If we discover a child under 13 has provided us with data, we will delete it immediately from our servers.
-9. Account Deletion & Data Retention
-You have the full right to delete your account at any time via the App Settings. Upon deletion, all your personal data, transaction history, and mined balance will be permanently erased from our encrypted servers and cannot be recovered.
-10. Policy Updates & Contact
-We may update this policy periodically to reflect new features or regulatory changes. Users will be notified of significant changes via the app dashboard. For any privacy-related inquiries, contact our core team at: error404.coreteam@gmail.com.
 
-        <h2>Contact Us</h2>
-        <p>Email: error404.coreteam@gmail.com</p>
+<div class="container">
+    <h1>Privacy & Security Policy</h1>
+    <p class="last-update"><strong>Last Updated: October 26, 2023</strong></p>
+
+    <h2>1. Introduction & Mission</h2>
+    <p>At <strong>Error404 Network</strong>, your privacy is our top priority. This policy outlines how we handle your data to provide a safe, fair, and transparent cloud mining experience. By using the app, you agree to the terms described herein.</p>
+
+    <h2>2. Data Collection & Authentication</h2>
+    <p>We collect minimal personal information necessary for account security. When you register via Google Sign-In, we collect your <strong>Name, Email, and Profile Picture</strong>. This information is used exclusively to verify your identity and protect your mined balance.</p>
+
+    <h2>3. Mining Data & "Proof of Presence"</h2>
+    <p>To ensure a fair distribution of $E404 tokens, we record your local mining sessions, start/end timestamps, and "Proof of Presence" logs. This data is processed on our secure servers to calculate rewards without taxing your device's hardware.</p>
+
+    <h2>4. Data Security & Encryption</h2>
+    <p>All user data and financial balances are stored on encrypted cloud servers managed by <strong>Supabase</strong>. We utilize strict Row Level Security (RLS) protocols, ensuring that your private data is accessible only to you and cannot be intercepted by other users.</p>
+
+    <h2>5. Advertisement & Operational Funding</h2>
+    <p>Error404 Network follows an ad-supported model. Revenue generated from <strong>Google AdMob</strong> is used to fund our high-scale infrastructure, including server maintenance, real-time database costs, and security audits. Displaying ads allows us to keep the service 100% free for the community.</p>
+
+    <h2>6. Anti-Cheat & Network Integrity</h2>
+    <p>To protect the value of $E404 tokens, we monitor device identifiers to prevent "Sybil attacks" (creating multiple accounts). Any attempt to manipulate system time, use emulators, or use cheating tools will result in a permanent account ban and forfeiture of balance.</p>
+
+    <h2>7. Third-Party Service Providers</h2>
+    <p>We integrate with trusted industry leaders to provide our services:</p>
+    <ul>
+        <li><strong>Supabase:</strong> For secure authentication and database management.</li>
+        <li><strong>Firebase:</strong> For real-time project news and cloud notifications.</li>
+        <li><strong>Google AdMob:</strong> For providing integrated advertisements.</li>
+    </ul>
+
+    <h2>8. Children’s Privacy</h2>
+    <p>Our services are not directed at individuals under the age of 13. We do not knowingly collect personal data from children. If we discover a child under 13 has provided us with data, we will delete it immediately from our servers.</p>
+
+    <h2>9. Account Deletion & Data Retention</h2>
+    <p>You have the full right to delete your account at any time via the App Settings. Upon deletion, all your personal data, transaction history, and mined balance will be <strong>permanently erased</strong> from our encrypted servers and cannot be recovered.</p>
+
+    <h2>10. Policy Updates & Contact</h2>
+    <p>We may update this policy periodically to reflect new features or regulatory changes. Users will be notified of significant changes via the app dashboard.</p>
+
+    <div class="contact-box">
+        <strong>For any privacy-related inquiries, contact our core team at:</strong><br>
+        <a href="mailto:error404.coreteam@gmail.com" style="color: #00bcd4; text-decoration: none;">error404.coreteam@gmail.com</a>
     </div>
+
+    <div class="footer">
+        © 2023 Error404 Network. All Rights Reserved.
+    </div>
+</div>
+
 </body>
 </html>
